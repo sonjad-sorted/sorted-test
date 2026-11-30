@@ -55,38 +55,50 @@ textarea{
 header{
   padding:20px 30px;
   border-bottom:1px solid var(--line);
+
   display:flex;
   align-items:center;
   justify-content:space-between;
+
   position:sticky;
   top:0;
   z-index:10;
+
   background:rgba(255,255,255,.97);
 }
 
 .logo{
   font-family:"Cormorant Garamond",serif;
+
   font-size:34px;
   font-weight:600;
+
   color:var(--green);
+
   letter-spacing:.08em;
   line-height:.9;
 }
 
 .concierge{
-  color:var(--green);
   margin-top:8px;
+
+  color:var(--green);
+
   font-size:9px;
   font-weight:600;
+
   letter-spacing:.30em;
 }
 
 .ownerbtn{
+  padding:9px 14px;
+
   border:1px solid var(--line);
   border-radius:10px;
-  padding:9px 14px;
+
   color:var(--green);
   background:#fff;
+
   cursor:pointer;
 }
 
@@ -94,43 +106,47 @@ header{
 /* HERO */
 
 .hero{
-  padding:66px 24px 50px;
+  padding:55px 24px 40px;
+
   text-align:center;
 
   background:
-  linear-gradient(
-    180deg,
-    #eaf3ef 0%,
-    #f6faf8 46%,
-    #ffffff 100%
-  );
+    linear-gradient(
+      180deg,
+      #eaf3ef 0%,
+      #f6faf8 50%,
+      #fff 100%
+    );
 }
 
 .hero h1{
-  margin:0 0 20px;
-
-  font-family:"Cormorant Garamond",serif;
-  font-size:clamp(55px,8vw,84px);
-  font-weight:500;
-  line-height:.88;
-  letter-spacing:-.025em;
+  margin:0 0 18px;
 
   color:var(--green);
+
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:clamp(48px,6vw,68px);
+  font-weight:500;
+
+  line-height:1;
+
+  letter-spacing:-.015em;
 }
 
 .hero p{
   max-width:640px;
+
   margin:auto;
 
-  font-size:16px;
-  line-height:1.8;
-  font-weight:400;
-
   color:var(--muted);
+
+  font-size:15px;
+  line-height:1.75;
 }
 
 .promise{
-  margin-top:28px;
+  margin-top:24px;
 
   color:var(--green);
 
@@ -145,9 +161,10 @@ header{
 
 main{
   max-width:820px;
+
   margin:auto;
 
-  padding:30px 20px 60px;
+  padding:22px 20px 60px;
 }
 
 
@@ -191,20 +208,20 @@ main{
   border:1px solid var(--line);
   border-radius:18px;
 
-  box-shadow:
-  0 10px 30px rgba(23,63,55,.055);
+  box-shadow:0 10px 30px rgba(23,63,55,.055);
 }
 
 h2{
   margin:0;
 
+  color:var(--green);
+
   font-family:"Cormorant Garamond",serif;
 
   font-size:33px;
   font-weight:500;
-  line-height:1;
 
-  color:var(--green);
+  line-height:1;
 }
 
 .intro{
@@ -212,9 +229,8 @@ h2{
 
   color:var(--muted);
 
-  line-height:1.6;
-
   font-size:14px;
+  line-height:1.6;
 }
 
 
@@ -245,6 +261,7 @@ h2{
 
 .service.selected{
   border-color:var(--green2);
+
   background:var(--soft);
 }
 
@@ -258,12 +275,12 @@ h2{
 .price{
   margin:7px 0;
 
+  color:var(--green);
+
   font-family:"Cormorant Garamond",serif;
 
   font-size:29px;
   font-weight:600;
-
-  color:var(--green);
 }
 
 .desc{
@@ -297,7 +314,6 @@ textarea{
   padding:13px;
 
   color:var(--ink);
-
   background:#fff;
 
   border:1px solid #cad5d0;
@@ -314,6 +330,7 @@ textarea:focus{
 
 textarea{
   min-height:92px;
+
   resize:vertical;
 }
 
@@ -330,6 +347,7 @@ textarea{
 
 .summary{
   margin-top:18px;
+
   padding:19px;
 
   background:#f5f8f6;
@@ -377,11 +395,12 @@ textarea{
 
 .check input{
   width:auto;
+
   margin-top:2px;
 }
 
 
-/* BUTTON */
+/* BUTTONS */
 
 .primary{
   width:100%;
@@ -396,18 +415,20 @@ textarea{
   color:#fff;
   background:var(--green);
 
-  font-family:"Montserrat",sans-serif;
-
   font-size:12px;
   font-weight:600;
 
-  letter-spacing:.06em;
+  letter-spacing:.055em;
 
   cursor:pointer;
 }
 
 .primary:hover{
   background:var(--green2);
+}
+
+.whatsappBtn{
+  background:#173f37;
 }
 
 
@@ -431,8 +452,18 @@ textarea{
 }
 
 .success p{
-  line-height:1.7;
   color:var(--muted);
+
+  line-height:1.7;
+}
+
+.testNotice{
+  margin-top:15px;
+
+  color:var(--muted);
+
+  font-size:10px;
+  line-height:1.6;
 }
 
 
@@ -444,6 +475,7 @@ textarea{
 
 .order{
   margin:11px 0;
+
   padding:16px;
 
   border:1px solid var(--line);
@@ -452,6 +484,7 @@ textarea{
 
 .order strong{
   color:var(--green);
+
   font-size:13px;
 }
 
@@ -467,16 +500,13 @@ textarea{
 
   padding:6px 10px;
 
+  color:var(--green);
   background:var(--soft);
 
   border-radius:20px;
 
-  color:var(--green);
-
   font-size:10px;
   font-weight:600;
-
-  letter-spacing:.03em;
 }
 
 
@@ -513,12 +543,19 @@ footer{
     font-size:8px;
   }
 
+  .ownerbtn{
+    padding:8px 10px;
+
+    font-size:11px;
+  }
+
   .hero{
-    padding:52px 18px 38px;
+    padding:46px 18px 34px;
   }
 
   .hero h1{
-    font-size:59px;
+    font-size:54px;
+    line-height:.92;
   }
 
   .hero p{
@@ -526,7 +563,7 @@ footer{
   }
 
   main{
-    padding:20px 14px 50px;
+    padding:16px 14px 50px;
   }
 
   .services,
@@ -581,14 +618,15 @@ class="hero"
 id="hero">
 
 <h1>
-Your time.<br>
-Returned.
+Your time. Returned.
 </h1>
 
 
 <p>
+
 We collect your laundry, take care of the rest,
 and return it beautifully folded and ready to put away.
+
 </p>
 
 
@@ -629,8 +667,11 @@ THIS WEEK'S AVAILABILITY
 
 <section class="card">
 
+
 <h2>
+
 What can we take care of?
+
 </h2>
 
 
@@ -652,12 +693,18 @@ data-price="220"
 onclick="choose(this)">
 
 <div class="service-title">
+
 Standard Mixed Bag
+
 </div>
 
+
 <div class="price">
+
 R220
+
 </div>
+
 
 <div class="desc">
 
@@ -676,12 +723,18 @@ data-price="140"
 onclick="choose(this)">
 
 <div class="service-title">
+
 Sports & Activewear
+
 </div>
 
+
 <div class="price">
+
 R140
+
 </div>
+
 
 <div class="desc">
 
@@ -700,12 +753,18 @@ data-price="280"
 onclick="choose(this)">
 
 <div class="service-title">
+
 Bedding & Linen
+
 </div>
 
+
 <div class="price">
+
 R280
+
 </div>
+
 
 <div class="desc">
 
@@ -724,12 +783,18 @@ data-price="160"
 onclick="choose(this)">
 
 <div class="service-title">
+
 Blanket / Heavy Duvet
+
 </div>
 
+
 <div class="price">
+
 R160
+
 </div>
+
 
 <div class="desc">
 
@@ -744,7 +809,9 @@ One bulky item, subject to its care label and suitability.
 
 
 <label>
+
 Quantity
+
 </label>
 
 
@@ -753,18 +820,25 @@ id="qty"
 onchange="updateSummary()">
 
 <option value="1">
+
 1 bag / item
+
 </option>
 
 <option value="2">
+
 2 bags / items
+
 </option>
 
 <option value="3">
+
 3 bags / items
+
 </option>
 
 </select>
+
 
 </section>
 
@@ -774,7 +848,9 @@ onchange="updateSummary()">
 
 
 <h2>
+
 Collection
+
 </h2>
 
 
@@ -792,8 +868,11 @@ Where should SORTED. collect your laundry?
 <div>
 
 <label>
+
 Name
+
 </label>
+
 
 <input
 id="name"
@@ -806,11 +885,15 @@ placeholder="Your name">
 <div>
 
 <label>
+
 WhatsApp number
+
 </label>
+
 
 <input
 id="phone"
+type="tel"
 placeholder="082 123 4567">
 
 </div>
@@ -820,7 +903,9 @@ placeholder="082 123 4567">
 
 
 <label>
+
 Collection address
+
 </label>
 
 
@@ -831,18 +916,24 @@ placeholder="House / unit and street">
 
 
 <label>
+
 Collection cycle
+
 </label>
 
 
 <select id="cycle">
 
 <option>
+
 Monday collection → Wednesday return
+
 </option>
 
 <option>
+
 Wednesday collection → Friday return
+
 </option>
 
 </select>
@@ -850,7 +941,9 @@ Wednesday collection → Friday return
 
 
 <label>
+
 Anything we should know?
+
 </label>
 
 
@@ -868,7 +961,9 @@ placeholder="Gate instructions, stains, special handling requests...">
 
 
 <h2>
+
 Review your booking
+
 </h2>
 
 
@@ -879,8 +974,11 @@ Review your booking
 <div class="row">
 
 <span>
+
 Service
+
 </span>
+
 
 <strong id="sumService">
 
@@ -895,11 +993,16 @@ Standard Mixed Bag
 <div class="row">
 
 <span>
+
 Quantity
+
 </span>
 
+
 <strong id="sumQty">
+
 1
+
 </strong>
 
 </div>
@@ -909,11 +1012,16 @@ Quantity
 <div class="row total">
 
 <span>
+
 Total
+
 </span>
 
+
 <span id="sumTotal">
+
 R220
+
 </span>
 
 </div>
@@ -951,6 +1059,14 @@ CONFIRM TEST BOOKING
 </button>
 
 
+<div class="testNotice">
+
+This is a test booking only. No payment will be taken
+and no laundry collection will be scheduled.
+
+</div>
+
+
 </section>
 
 
@@ -961,7 +1077,9 @@ id="success">
 
 
 <h2>
+
 You're SORTED.
+
 </h2>
 
 
@@ -970,12 +1088,20 @@ You're SORTED.
 
 
 <button
-class="primary"
+class="primary whatsappBtn"
 onclick="sendWhatsApp()">
 
-SEND TEST BOOKING TO SORTED. ON WHATSAPP
+SEND BOOKING TO SORTED. ON WHATSAPP
 
 </button>
+
+
+<div class="testNotice">
+
+WhatsApp will open with your test booking already prepared.
+Simply press Send to complete the test.
+
+</div>
 
 
 </div>
@@ -992,7 +1118,9 @@ SEND TEST BOOKING TO SORTED. ON WHATSAPP
 
 
 <h2>
+
 SORTED. dashboard
+
 </h2>
 
 
@@ -1005,7 +1133,7 @@ Prototype bookings stored on this device.
 
 <div id="orders">
 
-No bookings yet.
+No test bookings yet.
 
 </div>
 
@@ -1014,6 +1142,7 @@ No bookings yet.
 
 
 </div>
+
 
 </main>
 
@@ -1032,13 +1161,31 @@ SORTED. Laundry Concierge · Your time. Returned.
 
 <script>
 
+
 const LIMIT=10;
 
-let service="Standard Mixed Bag";
 
-let price=220;
+/*
+SORTED. WhatsApp Business number
+082 723 7528
+International WhatsApp format:
+27827237528
+*/
 
-let latestOrder=null;
+const SORTED_WHATSAPP =
+"27827237528";
+
+
+let service =
+"Standard Mixed Bag";
+
+
+let price =
+220;
+
+
+let latestOrder =
+null;
 
 
 
@@ -1062,7 +1209,9 @@ localStorage.setItem(
 
 "sortedOrders",
 
-JSON.stringify(data)
+JSON.stringify(
+data
+)
 
 );
 
@@ -1076,7 +1225,8 @@ return getOrders()
 
 .reduce(
 
-(n,o)=>n+o.qty,
+(n,o)=>
+n + Number(o.qty),
 
 0
 
@@ -1089,11 +1239,14 @@ return getOrders()
 function choose(el){
 
 document
-.querySelectorAll(".service")
+.querySelectorAll(
+".service"
+)
 
 .forEach(
 
-x=>x.classList.remove(
+x=>
+x.classList.remove(
 "selected"
 )
 
@@ -1105,11 +1258,11 @@ el.classList.add(
 );
 
 
-service=
+service =
 el.dataset.name;
 
 
-price=
+price =
 Number(
 el.dataset.price
 );
@@ -1123,33 +1276,43 @@ updateSummary();
 
 function updateSummary(){
 
-const qty=
+const qty =
 
 Number(
 
 document
-.getElementById("qty")
+.getElementById(
+"qty"
+)
 .value
 
 );
 
 
 document
-.getElementById("sumService")
-.textContent=service;
+.getElementById(
+"sumService"
+)
+.textContent =
+service;
 
 
 document
-.getElementById("sumQty")
-.textContent=qty;
+.getElementById(
+"sumQty"
+)
+.textContent =
+qty;
 
 
 document
-.getElementById("sumTotal")
-.textContent=
+.getElementById(
+"sumTotal"
+)
+.textContent =
 
-"R"+
-(price*qty);
+"R" +
+(price * qty);
 
 
 updateCapacity();
@@ -1160,13 +1323,13 @@ updateCapacity();
 
 function updateCapacity(){
 
-const remaining=
+const remaining =
 
 Math.max(
 
 0,
 
-LIMIT-used()
+LIMIT - used()
 
 );
 
@@ -1175,11 +1338,11 @@ document
 .getElementById(
 "capacityText"
 )
-.textContent=
+.textContent =
 
-remaining+
-" of "+
-LIMIT+
+remaining +
+" of " +
+LIMIT +
 " bags available";
 
 }
@@ -1188,51 +1351,69 @@ LIMIT+
 
 function book(){
 
-const name=
+
+const name =
 
 document
-.getElementById("name")
+.getElementById(
+"name"
+)
 .value
 .trim();
 
 
-const phone=
+
+const phone =
 
 document
-.getElementById("phone")
+.getElementById(
+"phone"
+)
 .value
 .trim();
 
 
-const address=
+
+const address =
 
 document
-.getElementById("address")
+.getElementById(
+"address"
+)
 .value
 .trim();
 
 
-const cycle=
+
+const cycle =
 
 document
-.getElementById("cycle")
+.getElementById(
+"cycle"
+)
 .value;
 
 
-const notes=
+
+const notes =
 
 document
-.getElementById("notes")
+.getElementById(
+"notes"
+)
 .value
 .trim();
 
 
-const qty=
+
+const qty =
 
 Number(
 
 document
-.getElementById("qty")
+.getElementById(
+"qty"
+)
 .value
 
 );
@@ -1260,7 +1441,9 @@ return;
 if(
 
 !document
-.getElementById("terms")
+.getElementById(
+"terms"
+)
 .checked
 
 ){
@@ -1278,7 +1461,7 @@ return;
 
 
 if(
-used()+qty > LIMIT
+used() + qty > LIMIT
 ){
 
 alert(
@@ -1293,31 +1476,31 @@ return;
 
 
 
-latestOrder={
+latestOrder = {
 
 id:
 
-"S"+
+"S" +
 Date.now()
 .toString()
 .slice(-6),
 
-name,
+name:name,
 
-phone,
+phone:phone,
 
-address,
+address:address,
 
-cycle,
+cycle:cycle,
 
-notes,
+notes:notes,
 
-qty,
+qty:qty,
 
-service,
+service:service,
 
 total:
-price*qty,
+price * qty,
 
 status:
 "Test booking"
@@ -1326,7 +1509,7 @@ status:
 
 
 
-const data=
+const data =
 getOrders();
 
 
@@ -1342,14 +1525,14 @@ data
 
 
 document
-
 .querySelectorAll(
 "#customer .card"
 )
 
 .forEach(
 
-x=>x.style.display=
+x =>
+x.style.display =
 "none"
 
 );
@@ -1357,51 +1540,46 @@ x=>x.style.display=
 
 
 document
-
 .querySelector(
 ".capacity"
 )
-
-.style.display=
+.style.display =
 "none";
 
 
 
 document
-
 .getElementById(
 "success"
 )
-
-.style.display=
+.style.display =
 "block";
 
 
 
 document
-
 .getElementById(
 "successText"
 )
+.innerHTML =
 
-.innerHTML=
+"<strong>" +
+latestOrder.id +
+"</strong><br><br>" +
 
-"<strong>"+
-latestOrder.id+
-"</strong><br><br>"+
+latestOrder.qty +
+" × " +
+latestOrder.service +
 
-latestOrder.qty+
-" × "+
-latestOrder.service+
+"<br>" +
 
-"<br>"+
-latestOrder.cycle+
+latestOrder.cycle +
 
-"<br><br>"+
+"<br><br>" +
 
-"<strong>"+
-"TEST ONLY · R"+
-latestOrder.total+
+"<strong>" +
+"TEST ONLY · R" +
+latestOrder.total +
 "</strong>";
 
 
@@ -1414,37 +1592,68 @@ updateCapacity();
 
 function sendWhatsApp(){
 
+
 if(!latestOrder){
+
 return;
+
 }
 
 
 
-const text=
+let text =
 
 `Hi SORTED.
 
-This is a TEST booking.
+I'd like to submit this TEST booking.
 
 Booking: ${latestOrder.id}
 Name: ${latestOrder.name}
+Customer WhatsApp: ${latestOrder.phone}
 Service: ${latestOrder.service}
 Quantity: ${latestOrder.qty}
 Collection: ${latestOrder.cycle}
 Address: ${latestOrder.address}
-Total: R${latestOrder.total}
+Total: R${latestOrder.total}`;
 
-Please confirm my test booking.`;
 
+
+if(
+latestOrder.notes
+){
+
+text +=
+
+`
+
+Special instructions:
+${latestOrder.notes}`;
+
+}
+
+
+
+text +=
+
+`
+
+TEST BOOKING ONLY
+Please confirm that you received it.`;
+
+
+const url =
+
+"https://wa.me/" +
+SORTED_WHATSAPP +
+"?text=" +
+encodeURIComponent(
+text
+);
 
 
 window.open(
 
-"https://wa.me/?text="+
-
-encodeURIComponent(
-text
-),
+url,
 
 "_blank"
 
@@ -1456,7 +1665,8 @@ text
 
 function toggleOwner(){
 
-const owner=
+
+const owner =
 
 document
 .getElementById(
@@ -1465,7 +1675,7 @@ document
 
 
 
-const customer=
+const customer =
 
 document
 .getElementById(
@@ -1474,7 +1684,7 @@ document
 
 
 
-const hero=
+const hero =
 
 document
 .getElementById(
@@ -1483,14 +1693,14 @@ document
 
 
 
-const showing=
+const showing =
 
 owner.style.display ===
 "block";
 
 
 
-owner.style.display=
+owner.style.display =
 
 showing
 ? "none"
@@ -1498,7 +1708,7 @@ showing
 
 
 
-customer.style.display=
+customer.style.display =
 
 showing
 ? "block"
@@ -1506,7 +1716,7 @@ showing
 
 
 
-hero.style.display=
+hero.style.display =
 
 showing
 ? "block"
@@ -1514,7 +1724,9 @@ showing
 
 
 
-if(!showing){
+if(
+!showing
+){
 
 renderOrders();
 
@@ -1526,11 +1738,12 @@ renderOrders();
 
 function renderOrders(){
 
-const data=
+
+const data =
 getOrders();
 
 
-const box=
+const box =
 
 document
 .getElementById(
@@ -1543,10 +1756,10 @@ if(
 !data.length
 ){
 
-box.innerHTML=
+box.innerHTML =
 
-'<p class="intro">'+
-'No test bookings yet.'+
+'<p class="intro">' +
+'No test bookings yet.' +
 '</p>';
 
 return;
@@ -1555,13 +1768,13 @@ return;
 
 
 
-box.innerHTML=
+box.innerHTML =
 
 data
 
 .map(
 
-o=>`
+o => `
 
 <div class="order">
 
@@ -1573,6 +1786,7 @@ ${o.id}
 
 </strong>
 
+
 <p>
 
 ${o.qty}
@@ -1583,6 +1797,7 @@ R${o.total}
 
 </p>
 
+
 <p>
 
 ${safe(o.address)}
@@ -1592,6 +1807,7 @@ ${safe(o.address)}
 ${safe(o.cycle)}
 
 </p>
+
 
 <span class="status">
 
@@ -1619,7 +1835,7 @@ return String(v)
 
 /[&<>"']/g,
 
-c=>({
+c => ({
 
 "&":"&amp;",
 
@@ -1642,6 +1858,7 @@ c=>({
 updateSummary();
 
 updateCapacity();
+
 
 </script>
 
