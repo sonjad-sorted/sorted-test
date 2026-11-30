@@ -11,7 +11,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-
 :root{
   --green:#173f37;
   --green2:#276458;
@@ -22,9 +21,7 @@
   --line:#dce3df;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
 body{
   margin:0;
@@ -34,12 +31,7 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 
-button,
-input,
-select,
-textarea{
-  font:inherit;
-}
+button,input,select,textarea{font:inherit}
 
 .app{
   max-width:1100px;
@@ -49,209 +41,156 @@ textarea{
   box-shadow:0 0 50px rgba(23,63,55,.05);
 }
 
-
 /* HEADER */
 
 header{
   padding:20px 30px;
   border-bottom:1px solid var(--line);
-
   display:flex;
   align-items:center;
   justify-content:space-between;
-
   position:sticky;
   top:0;
   z-index:10;
-
   background:rgba(255,255,255,.97);
 }
 
 .logo{
   font-family:"Cormorant Garamond",serif;
-
   font-size:34px;
   font-weight:600;
-
   color:var(--green);
-
   letter-spacing:.08em;
   line-height:.9;
 }
 
 .concierge{
   margin-top:8px;
-
   color:var(--green);
-
   font-size:9px;
   font-weight:600;
-
   letter-spacing:.30em;
 }
 
 .ownerbtn{
   padding:9px 14px;
-
   border:1px solid var(--line);
   border-radius:10px;
-
   color:var(--green);
   background:#fff;
-
   cursor:pointer;
 }
-
 
 /* HERO */
 
 .hero{
   padding:55px 24px 40px;
-
   text-align:center;
-
-  background:
-    linear-gradient(
-      180deg,
-      #eaf3ef 0%,
-      #f6faf8 50%,
-      #fff 100%
-    );
+  background:linear-gradient(
+    180deg,
+    #eaf3ef 0%,
+    #f6faf8 50%,
+    #fff 100%
+  );
 }
 
 .hero h1{
   margin:0 0 18px;
-
   color:var(--green);
-
   font-family:"Cormorant Garamond",serif;
-
   font-size:clamp(48px,6vw,68px);
   font-weight:500;
-
   line-height:1;
-
   letter-spacing:-.015em;
 }
 
 .hero p{
   max-width:640px;
-
   margin:auto;
-
   color:var(--muted);
-
   font-size:15px;
   line-height:1.75;
 }
 
 .promise{
   margin-top:24px;
-
   color:var(--green);
-
   font-size:10px;
   font-weight:600;
-
   letter-spacing:.26em;
 }
-
 
 /* MAIN */
 
 main{
   max-width:820px;
-
   margin:auto;
-
   padding:22px 20px 60px;
 }
-
 
 /* CAPACITY */
 
 .capacity{
   padding:21px 22px;
   margin-bottom:22px;
-
   color:#fff;
   background:var(--green);
-
   border-radius:17px;
 }
 
 .capacity small{
   opacity:.76;
-
   font-size:10px;
   letter-spacing:.10em;
 }
 
 .capacity strong{
   display:block;
-
   margin-top:5px;
-
   font-size:21px;
   font-weight:500;
 }
-
 
 /* CARDS */
 
 .card{
   padding:27px;
   margin-bottom:20px;
-
   background:#fff;
-
   border:1px solid var(--line);
   border-radius:18px;
-
   box-shadow:0 10px 30px rgba(23,63,55,.055);
 }
 
 h2{
   margin:0;
-
   color:var(--green);
-
   font-family:"Cormorant Garamond",serif;
-
   font-size:33px;
   font-weight:500;
-
   line-height:1;
 }
 
 .intro{
   margin:10px 0 22px;
-
   color:var(--muted);
-
   font-size:14px;
   line-height:1.6;
 }
-
 
 /* SERVICES */
 
 .services{
   display:grid;
-
   grid-template-columns:1fr 1fr;
-
   gap:12px;
 }
 
 .service{
   padding:18px;
-
   border:1.5px solid #dde5e1;
   border-radius:14px;
-
   cursor:pointer;
-
   transition:.15s;
 }
 
@@ -261,64 +200,47 @@ h2{
 
 .service.selected{
   border-color:var(--green2);
-
   background:var(--soft);
 }
 
 .service-title{
   color:var(--green);
-
   font-size:14px;
   font-weight:600;
 }
 
 .price{
   margin:7px 0;
-
   color:var(--green);
-
   font-family:"Cormorant Garamond",serif;
-
   font-size:29px;
   font-weight:600;
 }
 
 .desc{
   color:var(--muted);
-
   font-size:12px;
   line-height:1.55;
 }
-
 
 /* FORM */
 
 label{
   display:block;
-
   margin:16px 0 7px;
-
   color:var(--green);
-
   font-size:11px;
   font-weight:600;
-
   letter-spacing:.04em;
 }
 
-input,
-select,
-textarea{
+input,select,textarea{
   width:100%;
-
   padding:13px;
-
   color:var(--ink);
   background:#fff;
-
   border:1px solid #cad5d0;
   border-radius:10px;
-
   outline:none;
 }
 
@@ -330,96 +252,68 @@ textarea:focus{
 
 textarea{
   min-height:92px;
-
   resize:vertical;
 }
 
 .cols{
   display:grid;
-
   grid-template-columns:1fr 1fr;
-
   gap:14px;
 }
-
 
 /* SUMMARY */
 
 .summary{
   margin-top:18px;
-
   padding:19px;
-
   background:#f5f8f6;
-
   border-radius:13px;
 }
 
 .row{
   display:flex;
-
   justify-content:space-between;
-
   gap:18px;
-
   padding:7px 0;
-
   font-size:13px;
 }
 
 .total{
   margin-top:8px;
-
   padding-top:15px;
-
   border-top:1px solid var(--line);
-
   color:var(--green);
-
   font-size:19px;
   font-weight:600;
 }
 
 .check{
   display:flex;
-
   gap:9px;
-
   margin-top:17px;
-
   color:#4f5a56;
-
   font-size:11px;
   line-height:1.55;
 }
 
 .check input{
   width:auto;
-
   margin-top:2px;
 }
-
 
 /* BUTTONS */
 
 .primary{
   width:100%;
-
   margin-top:19px;
-
   padding:15px;
-
   border:0;
   border-radius:11px;
-
   color:#fff;
   background:var(--green);
-
   font-size:12px;
   font-weight:600;
-
   letter-spacing:.055em;
-
   cursor:pointer;
 }
 
@@ -427,22 +321,13 @@ textarea{
   background:var(--green2);
 }
 
-.whatsappBtn{
-  background:#173f37;
-}
-
-
 /* SUCCESS */
 
 .success{
   display:none;
-
   padding:42px 30px;
-
   text-align:center;
-
   background:#edf7f1;
-
   border:1px solid #bddbcc;
   border-radius:18px;
 }
@@ -453,19 +338,15 @@ textarea{
 
 .success p{
   color:var(--muted);
-
   line-height:1.7;
 }
 
 .testNotice{
   margin-top:15px;
-
   color:var(--muted);
-
   font-size:10px;
   line-height:1.6;
 }
-
 
 /* OWNER */
 
@@ -475,77 +356,55 @@ textarea{
 
 .order{
   margin:11px 0;
-
   padding:16px;
-
   border:1px solid var(--line);
   border-radius:13px;
 }
 
 .order strong{
   color:var(--green);
-
   font-size:13px;
 }
 
 .order p{
   color:var(--muted);
-
   font-size:12px;
   line-height:1.6;
 }
 
 .status{
   display:inline-block;
-
   padding:6px 10px;
-
   color:var(--green);
   background:var(--soft);
-
   border-radius:20px;
-
   font-size:10px;
   font-weight:600;
 }
-
 
 /* FOOTER */
 
 footer{
   padding:30px;
-
   text-align:center;
-
   border-top:1px solid var(--line);
-
   color:var(--muted);
-
   font-size:10px;
-
   letter-spacing:.05em;
 }
-
 
 /* MOBILE */
 
 @media(max-width:640px){
 
-  header{
-    padding:16px;
-  }
+  header{padding:16px}
 
-  .logo{
-    font-size:30px;
-  }
+  .logo{font-size:30px}
 
-  .concierge{
-    font-size:8px;
-  }
+  .concierge{font-size:8px}
 
   .ownerbtn{
     padding:8px 10px;
-
     font-size:11px;
   }
 
@@ -574,117 +433,74 @@ footer{
   .card{
     padding:21px;
   }
-
 }
 
 </style>
 </head>
 
-
 <body>
 
 <div class="app">
 
-
 <header>
 
 <div class="brand">
-
-<div class="logo">
-SORTED.
+  <div class="logo">SORTED.</div>
+  <div class="concierge">LAUNDRY CONCIERGE</div>
 </div>
-
-<div class="concierge">
-LAUNDRY CONCIERGE
-</div>
-
-</div>
-
 
 <button
 class="ownerbtn"
 onclick="toggleOwner()">
-
 Owner view
-
 </button>
 
 </header>
 
-
-
-<section
-class="hero"
-id="hero">
+<section class="hero" id="hero">
 
 <h1>
 Your time. Returned.
 </h1>
 
-
 <p>
-
 We collect your laundry, take care of the rest,
 and return it beautifully folded and ready to put away.
-
 </p>
 
-
 <div class="promise">
-
 COLLECTED · CARED FOR · RETURNED
-
 </div>
 
 </section>
 
-
-
 <main>
 
-
 <div id="customer">
-
 
 <div class="capacity">
 
 <small>
-
 THIS WEEK'S AVAILABILITY
-
 </small>
 
-
 <strong id="capacityText">
-
 10 of 10 bags available
-
 </strong>
 
 </div>
 
-
-
 <section class="card">
 
-
 <h2>
-
 What can we take care of?
-
 </h2>
 
-
 <p class="intro">
-
 Choose the service that best suits this collection.
-
 </p>
 
-
-
 <div class="services">
-
 
 <div
 class="service selected"
@@ -693,28 +509,18 @@ data-price="220"
 onclick="choose(this)">
 
 <div class="service-title">
-
 Standard Mixed Bag
-
 </div>
-
 
 <div class="price">
-
 R220
-
 </div>
-
 
 <div class="desc">
-
 Everyday clothing washed, dried, folded and pressed where appropriate.
-
 </div>
 
 </div>
-
-
 
 <div
 class="service"
@@ -723,28 +529,18 @@ data-price="140"
 onclick="choose(this)">
 
 <div class="service-title">
-
 Sports & Activewear
-
 </div>
-
 
 <div class="price">
-
 R140
-
 </div>
-
 
 <div class="desc">
-
 Dedicated care for gym wear, running gear and technical fabrics.
-
 </div>
 
 </div>
-
-
 
 <div
 class="service"
@@ -753,28 +549,18 @@ data-price="280"
 onclick="choose(this)">
 
 <div class="service-title">
-
 Bedding & Linen
-
 </div>
-
 
 <div class="price">
-
 R280
-
 </div>
-
 
 <div class="desc">
-
 Sheets, duvet covers, pillowcases and household towels.
-
 </div>
 
 </div>
-
-
 
 <div
 class="service"
@@ -783,96 +569,62 @@ data-price="160"
 onclick="choose(this)">
 
 <div class="service-title">
-
 Blanket / Heavy Duvet
-
 </div>
-
 
 <div class="price">
-
 R160
-
 </div>
-
 
 <div class="desc">
-
 One bulky item, subject to its care label and suitability.
-
 </div>
 
 </div>
 
 </div>
-
-
 
 <label>
-
 Quantity
-
 </label>
-
 
 <select
 id="qty"
 onchange="updateSummary()">
 
 <option value="1">
-
 1 bag / item
-
 </option>
 
 <option value="2">
-
 2 bags / items
-
 </option>
 
 <option value="3">
-
 3 bags / items
-
 </option>
 
 </select>
 
-
 </section>
-
-
 
 <section class="card">
 
-
 <h2>
-
 Collection
-
 </h2>
 
-
 <p class="intro">
-
 Where should SORTED. collect your laundry?
-
 </p>
 
-
-
 <div class="cols">
-
 
 <div>
 
 <label>
-
 Name
-
 </label>
-
 
 <input
 id="name"
@@ -880,16 +632,11 @@ placeholder="Your name">
 
 </div>
 
-
-
 <div>
 
 <label>
-
 WhatsApp number
-
 </label>
-
 
 <input
 id="phone"
@@ -900,155 +647,83 @@ placeholder="082 123 4567">
 
 </div>
 
-
-
 <label>
-
 Collection address
-
 </label>
-
 
 <input
 id="address"
 placeholder="House / unit and street">
 
-
-
 <label>
-
 Collection cycle
-
 </label>
-
 
 <select id="cycle">
 
 <option>
-
 Monday collection → Wednesday return
-
 </option>
 
 <option>
-
 Wednesday collection → Friday return
-
 </option>
 
 </select>
 
-
-
 <label>
-
 Anything we should know?
-
 </label>
-
 
 <textarea
 id="notes"
-placeholder="Gate instructions, stains, special handling requests...">
-</textarea>
-
+placeholder="Gate instructions, stains, special handling requests..."></textarea>
 
 </section>
 
-
-
 <section class="card">
 
-
 <h2>
-
 Review your booking
-
 </h2>
-
-
 
 <div class="summary">
 
-
 <div class="row">
-
-<span>
-
-Service
-
-</span>
-
-
+<span>Service</span>
 <strong id="sumService">
-
 Standard Mixed Bag
-
 </strong>
-
 </div>
-
-
 
 <div class="row">
-
-<span>
-
-Quantity
-
-</span>
-
-
+<span>Quantity</span>
 <strong id="sumQty">
-
 1
-
 </strong>
-
 </div>
-
-
 
 <div class="row total">
-
-<span>
-
-Total
-
-</span>
-
-
+<span>Total</span>
 <span id="sumTotal">
-
 R220
-
 </span>
-
 </div>
 
-
 </div>
-
-
 
 <div class="check">
-
 
 <input
 type="checkbox"
 id="terms">
 
-
 <span>
-
 I confirm that the items are suitable for the selected laundry
 service and that any special care requirements have been disclosed.
-
 </span>
 
 </div>
-
-
 
 <button
 class="primary"
@@ -1058,43 +733,32 @@ CONFIRM TEST BOOKING
 
 </button>
 
-
 <div class="testNotice">
 
-This is a test booking only. No payment will be taken
-and no laundry collection will be scheduled.
+This is a test booking only. No payment will be taken and
+no laundry collection will be scheduled.
 
 </div>
 
-
 </section>
-
-
 
 <div
 class="success"
 id="success">
 
-
 <h2>
-
 You're SORTED.
-
 </h2>
 
-
-<p id="successText">
-</p>
-
+<p id="successText"></p>
 
 <button
-class="primary whatsappBtn"
+class="primary"
 onclick="sendWhatsApp()">
 
 SEND BOOKING TO SORTED. ON WHATSAPP
 
 </button>
-
 
 <div class="testNotice">
 
@@ -1103,243 +767,140 @@ Simply press Send to complete the test.
 
 </div>
 
-
 </div>
 
-
 </div>
-
-
 
 <div id="owner">
 
-
 <section class="card">
 
-
 <h2>
-
 SORTED. dashboard
-
 </h2>
 
-
 <p class="intro">
-
 Prototype bookings stored on this device.
-
 </p>
 
-
 <div id="orders">
-
 No test bookings yet.
-
 </div>
-
 
 </section>
 
-
 </div>
-
 
 </main>
 
-
-
 <footer>
-
 SORTED. Laundry Concierge · Your time. Returned.
-
 </footer>
-
 
 </div>
 
-
-
 <script>
 
-
 const LIMIT=10;
-
-
-/*
-SORTED. WhatsApp Business number
-082 723 7528
-International WhatsApp format:
-27827237528
-*/
 
 const SORTED_WHATSAPP =
 "27827237528";
 
-
 let service =
 "Standard Mixed Bag";
-
 
 let price =
 220;
 
-
 let latestOrder =
 null;
-
-
 
 function getOrders(){
 
 return JSON.parse(
-
-localStorage.getItem(
-"sortedOrders"
-) || "[]"
-
+localStorage.getItem("sortedOrders") || "[]"
 );
 
 }
-
-
 
 function saveOrders(data){
 
 localStorage.setItem(
-
 "sortedOrders",
-
-JSON.stringify(
-data
-)
-
+JSON.stringify(data)
 );
 
 }
-
-
 
 function used(){
 
 return getOrders()
-
 .reduce(
-
-(n,o)=>
-n + Number(o.qty),
-
+(n,o)=>n + Number(o.qty),
 0
-
 );
 
 }
 
-
-
 function choose(el){
 
 document
-.querySelectorAll(
-".service"
-)
-
+.querySelectorAll(".service")
 .forEach(
-
-x=>
-x.classList.remove(
-"selected"
-)
-
+x=>x.classList.remove("selected")
 );
 
-
-el.classList.add(
-"selected"
-);
-
+el.classList.add("selected");
 
 service =
 el.dataset.name;
 
-
 price =
-Number(
-el.dataset.price
-);
-
+Number(el.dataset.price);
 
 updateSummary();
 
 }
 
-
-
 function updateSummary(){
 
 const qty =
-
 Number(
-
 document
-.getElementById(
-"qty"
-)
+.getElementById("qty")
 .value
-
 );
 
-
 document
-.getElementById(
-"sumService"
-)
+.getElementById("sumService")
 .textContent =
 service;
 
-
 document
-.getElementById(
-"sumQty"
-)
+.getElementById("sumQty")
 .textContent =
 qty;
 
-
 document
-.getElementById(
-"sumTotal"
-)
+.getElementById("sumTotal")
 .textContent =
-
-"R" +
-(price * qty);
-
+"R" + (price * qty);
 
 updateCapacity();
 
 }
 
-
-
 function updateCapacity(){
 
 const remaining =
-
 Math.max(
-
 0,
-
 LIMIT - used()
-
 );
 
-
 document
-.getElementById(
-"capacityText"
-)
+.getElementById("capacityText")
 .textContent =
-
 remaining +
 " of " +
 LIMIT +
@@ -1347,78 +908,43 @@ LIMIT +
 
 }
 
-
-
 function book(){
 
-
 const name =
-
 document
-.getElementById(
-"name"
-)
+.getElementById("name")
 .value
 .trim();
-
-
 
 const phone =
-
 document
-.getElementById(
-"phone"
-)
+.getElementById("phone")
 .value
 .trim();
-
-
 
 const address =
-
 document
-.getElementById(
-"address"
-)
+.getElementById("address")
 .value
 .trim();
-
-
 
 const cycle =
-
 document
-.getElementById(
-"cycle"
-)
+.getElementById("cycle")
 .value;
 
-
-
 const notes =
-
 document
-.getElementById(
-"notes"
-)
+.getElementById("notes")
 .value
 .trim();
 
-
-
 const qty =
-
 Number(
-
 document
-.getElementById(
-"qty"
-)
+.getElementById("qty")
 .value
-
 );
-
-
 
 if(
 !name ||
@@ -1427,59 +953,42 @@ if(
 ){
 
 alert(
-
 "Please enter your name, WhatsApp number and collection address."
-
 );
 
 return;
 
 }
 
-
-
 if(
-
 !document
-.getElementById(
-"terms"
-)
+.getElementById("terms")
 .checked
-
 ){
 
 alert(
-
 "Please confirm the laundry care statement."
-
 );
 
 return;
 
 }
-
-
 
 if(
 used() + qty > LIMIT
 ){
 
 alert(
-
 "That booking exceeds the remaining test capacity."
-
 );
 
 return;
 
 }
 
-
-
 latestOrder = {
 
 id:
-
 "S" +
 Date.now()
 .toString()
@@ -1507,60 +1016,35 @@ status:
 
 };
 
-
-
 const data =
 getOrders();
-
 
 data.push(
 latestOrder
 );
 
-
 saveOrders(
 data
 );
 
-
-
 document
-.querySelectorAll(
-"#customer .card"
-)
-
+.querySelectorAll("#customer .card")
 .forEach(
-
-x =>
-x.style.display =
-"none"
-
+x => x.style.display = "none"
 );
 
-
-
 document
-.querySelector(
-".capacity"
-)
+.querySelector(".capacity")
 .style.display =
 "none";
 
-
-
 document
-.getElementById(
-"success"
-)
+.getElementById("success")
 .style.display =
 "block";
 
-
-
 document
-.getElementById(
-"successText"
-)
+.getElementById("successText")
 .innerHTML =
 
 "<strong>" +
@@ -1572,7 +1056,6 @@ latestOrder.qty +
 latestOrder.service +
 
 "<br>" +
-
 latestOrder.cycle +
 
 "<br><br>" +
@@ -1582,287 +1065,175 @@ latestOrder.cycle +
 latestOrder.total +
 "</strong>";
 
-
-
 updateCapacity();
 
 }
 
-
-
 function sendWhatsApp(){
 
-
 if(!latestOrder){
-
 return;
-
 }
-
-
 
 let text =
 
-`Hi SORTED.
+`Hi SORTED. 👋
 
-I'd like to submit this TEST booking.
+Here's my test booking:
 
-Booking: ${latestOrder.id}
-Name: ${latestOrder.name}
-Customer WhatsApp: ${latestOrder.phone}
-Service: ${latestOrder.service}
-Quantity: ${latestOrder.qty}
-Collection: ${latestOrder.cycle}
-Address: ${latestOrder.address}
-Total: R${latestOrder.total}`;
+*${latestOrder.id} · ${latestOrder.service}*
+${latestOrder.qty} bag${latestOrder.qty > 1 ? "s" : ""} · R${latestOrder.total}
 
+*Collection*
+${latestOrder.cycle}
+${latestOrder.address}`;
 
-
-if(
-latestOrder.notes
-){
+if(latestOrder.notes){
 
 text +=
 
 `
 
-Special instructions:
+*Special instructions*
 ${latestOrder.notes}`;
 
 }
 
-
-
 text +=
 
 `
 
-TEST BOOKING ONLY
-Please confirm that you received it.`;
+*Customer*
+${latestOrder.name} · ${latestOrder.phone}
 
+_TEST BOOKING ONLY_`;
 
 const url =
 
 "https://wa.me/" +
 SORTED_WHATSAPP +
 "?text=" +
-encodeURIComponent(
-text
-);
-
+encodeURIComponent(text);
 
 window.open(
-
 url,
-
 "_blank"
-
 );
 
 }
 
-
-
 function toggleOwner(){
 
-
 const owner =
-
 document
-.getElementById(
-"owner"
-);
-
-
+.getElementById("owner");
 
 const customer =
-
 document
-.getElementById(
-"customer"
-);
-
-
+.getElementById("customer");
 
 const hero =
-
 document
-.getElementById(
-"hero"
-);
-
-
+.getElementById("hero");
 
 const showing =
-
-owner.style.display ===
-"block";
-
-
+owner.style.display === "block";
 
 owner.style.display =
-
 showing
 ? "none"
 : "block";
 
-
-
 customer.style.display =
-
 showing
 ? "block"
 : "none";
-
-
 
 hero.style.display =
-
 showing
 ? "block"
 : "none";
 
-
-
-if(
-!showing
-){
-
+if(!showing){
 renderOrders();
-
 }
 
 }
-
-
 
 function renderOrders(){
-
 
 const data =
 getOrders();
 
-
 const box =
-
 document
-.getElementById(
-"orders"
-);
+.getElementById("orders");
 
-
-
-if(
-!data.length
-){
+if(!data.length){
 
 box.innerHTML =
-
-'<p class="intro">' +
-'No test bookings yet.' +
-'</p>';
+'<p class="intro">No test bookings yet.</p>';
 
 return;
 
 }
 
-
-
 box.innerHTML =
 
-data
-
-.map(
-
+data.map(
 o => `
 
 <div class="order">
 
 <strong>
-
-${safe(o.name)}
-·
-${o.id}
-
+${safe(o.name)} · ${o.id}
 </strong>
 
-
 <p>
-
-${o.qty}
-×
+${o.qty} ×
 ${safe(o.service)}
-·
-R${o.total}
-
+· R${o.total}
 </p>
-
 
 <p>
-
 ${safe(o.address)}
-
 <br>
-
 ${safe(o.cycle)}
-
 </p>
-
 
 <span class="status">
-
 ${safe(o.status)}
-
 </span>
 
 </div>
 
 `
-
-)
-
-.join("");
+).join("");
 
 }
-
-
 
 function safe(v){
 
 return String(v)
-
 .replace(
-
 /[&<>"']/g,
-
 c => ({
 
 "&":"&amp;",
-
 "<":"&lt;",
-
 ">":"&gt;",
-
 '"':"&quot;",
-
 "'":"&#39;"
 
 })[c]
-
 );
 
 }
 
-
-
 updateSummary();
-
 updateCapacity();
-
 
 </script>
 
-
 </body>
-
 </html>
