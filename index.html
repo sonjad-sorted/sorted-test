@@ -19,9 +19,12 @@
   --ink:#17221e;
   --muted:#66736e;
   --line:#dce3df;
+  --white:#ffffff;
 }
 
-*{box-sizing:border-box}
+*{
+  box-sizing:border-box;
+}
 
 body{
   margin:0;
@@ -31,42 +34,57 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 
-button,input,select,textarea{font:inherit}
+button,
+input,
+select,
+textarea{
+  font:inherit;
+}
+
+button{
+  touch-action:manipulation;
+}
 
 .app{
   max-width:1100px;
-  margin:auto;
   min-height:100vh;
-  background:#fff;
+  margin:auto;
+  background:var(--white);
   box-shadow:0 0 50px rgba(23,63,55,.05);
 }
 
 /* HEADER */
 
 header{
-  padding:20px 30px;
-  border-bottom:1px solid var(--line);
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
   position:sticky;
   top:0;
   z-index:10;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:20px 30px;
+
   background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--line);
 }
 
 .logo{
+  color:var(--green);
+
   font-family:"Cormorant Garamond",serif;
   font-size:34px;
   font-weight:600;
-  color:var(--green);
-  letter-spacing:.08em;
   line-height:.9;
+  letter-spacing:.08em;
 }
 
 .concierge{
   margin-top:8px;
+
   color:var(--green);
+
   font-size:9px;
   font-weight:600;
   letter-spacing:.30em;
@@ -74,10 +92,13 @@ header{
 
 .ownerbtn{
   padding:9px 14px;
+
+  color:var(--green);
+  background:var(--white);
+
   border:1px solid var(--line);
   border-radius:10px;
-  color:var(--green);
-  background:#fff;
+
   cursor:pointer;
 }
 
@@ -85,18 +106,23 @@ header{
 
 .hero{
   padding:55px 24px 40px;
+
   text-align:center;
-  background:linear-gradient(
-    180deg,
-    #eaf3ef 0%,
-    #f6faf8 50%,
-    #fff 100%
-  );
+
+  background:
+    linear-gradient(
+      180deg,
+      #eaf3ef 0%,
+      #f6faf8 50%,
+      #ffffff 100%
+    );
 }
 
 .hero h1{
   margin:0 0 18px;
+
   color:var(--green);
+
   font-family:"Cormorant Garamond",serif;
   font-size:clamp(48px,6vw,68px);
   font-weight:500;
@@ -107,14 +133,18 @@ header{
 .hero p{
   max-width:640px;
   margin:auto;
+
   color:var(--muted);
+
   font-size:15px;
   line-height:1.75;
 }
 
 .promise{
   margin-top:24px;
+
   color:var(--green);
+
   font-size:10px;
   font-weight:600;
   letter-spacing:.26em;
@@ -133,22 +163,36 @@ main{
 .capacity{
   padding:21px 22px;
   margin-bottom:22px;
-  color:#fff;
+
+  color:var(--white);
   background:var(--green);
+
   border-radius:17px;
 }
 
 .capacity small{
   opacity:.76;
+
   font-size:10px;
   letter-spacing:.10em;
 }
 
 .capacity strong{
   display:block;
+
   margin-top:5px;
+
   font-size:21px;
   font-weight:500;
+}
+
+.capacity-note{
+  margin-top:7px;
+
+  opacity:.76;
+
+  font-size:10px;
+  line-height:1.5;
 }
 
 /* CARDS */
@@ -156,15 +200,20 @@ main{
 .card{
   padding:27px;
   margin-bottom:20px;
-  background:#fff;
+
+  background:var(--white);
+
   border:1px solid var(--line);
   border-radius:18px;
+
   box-shadow:0 10px 30px rgba(23,63,55,.055);
 }
 
 h2{
   margin:0;
+
   color:var(--green);
+
   font-family:"Cormorant Garamond",serif;
   font-size:33px;
   font-weight:500;
@@ -173,7 +222,9 @@ h2{
 
 .intro{
   margin:10px 0 22px;
+
   color:var(--muted);
+
   font-size:14px;
   line-height:1.6;
 }
@@ -187,31 +238,37 @@ h2{
 }
 
 .service{
+  display:flex;
+  flex-direction:column;
+
+  min-height:240px;
   padding:18px;
+
+  background:var(--white);
+
   border:1.5px solid #dde5e1;
   border-radius:14px;
-  cursor:pointer;
+
   transition:.15s;
 }
 
-.service:hover{
-  border-color:#94b4a8;
-}
-
-.service.selected{
-  border-color:var(--green2);
+.service.active{
   background:var(--soft);
+  border-color:var(--green2);
 }
 
 .service-title{
   color:var(--green);
+
   font-size:14px;
   font-weight:600;
 }
 
 .price{
   margin:7px 0;
+
   color:var(--green);
+
   font-family:"Cormorant Garamond",serif;
   font-size:29px;
   font-weight:600;
@@ -219,28 +276,93 @@ h2{
 
 .desc{
   color:var(--muted);
+
   font-size:12px;
   line-height:1.55;
+}
+
+.turnaround{
+  margin-top:10px;
+
+  color:var(--green2);
+
+  font-size:10px;
+  font-weight:600;
+  line-height:1.5;
+  letter-spacing:.02em;
+}
+
+.quantity-control{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  margin-top:auto;
+  padding-top:18px;
+}
+
+.quantity-control button{
+  display:grid;
+  place-items:center;
+
+  width:38px;
+  height:38px;
+
+  color:var(--green);
+  background:var(--white);
+
+  border:1px solid #cbd7d2;
+  border-radius:50%;
+
+  font-size:21px;
+  line-height:1;
+
+  cursor:pointer;
+}
+
+.quantity-control button:hover{
+  color:var(--white);
+  background:var(--green);
+  border-color:var(--green);
+}
+
+.quantity{
+  min-width:35px;
+
+  color:var(--green);
+
+  text-align:center;
+
+  font-size:17px;
+  font-weight:600;
 }
 
 /* FORM */
 
 label{
   display:block;
+
   margin:16px 0 7px;
+
   color:var(--green);
+
   font-size:11px;
   font-weight:600;
   letter-spacing:.04em;
 }
 
-input,select,textarea{
+input,
+select,
+textarea{
   width:100%;
   padding:13px;
+
   color:var(--ink);
-  background:#fff;
+  background:var(--white);
+
   border:1px solid #cad5d0;
   border-radius:10px;
+
   outline:none;
 }
 
@@ -261,37 +383,122 @@ textarea{
   gap:14px;
 }
 
+.schedule-note{
+  margin-top:10px;
+  padding:12px 14px;
+
+  color:var(--green);
+  background:var(--soft);
+
+  border-radius:10px;
+
+  font-size:11px;
+  line-height:1.6;
+}
+
+.schedule-note strong{
+  display:block;
+  margin-bottom:3px;
+}
+
 /* SUMMARY */
 
+.empty-basket{
+  padding:20px;
+
+  color:var(--muted);
+  background:#f7f9f8;
+
+  border-radius:12px;
+
+  text-align:center;
+
+  font-size:12px;
+  line-height:1.6;
+}
+
 .summary{
+  display:none;
+
   margin-top:18px;
   padding:19px;
+
   background:#f5f8f6;
+
   border-radius:13px;
 }
 
-.row{
-  display:flex;
-  justify-content:space-between;
-  gap:18px;
-  padding:7px 0;
-  font-size:13px;
+.summary-item{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:15px;
+
+  padding:9px 0;
+
+  border-bottom:1px solid #e1e8e4;
+
+  font-size:12px;
+  line-height:1.5;
+}
+
+.summary-item:last-of-type{
+  border-bottom:0;
+}
+
+.summary-name{
+  color:var(--ink);
+  font-weight:600;
+}
+
+.summary-return{
+  display:block;
+  margin-top:2px;
+
+  color:var(--muted);
+
+  font-size:10px;
+  font-weight:400;
+}
+
+.summary-price{
+  color:var(--green);
+  font-weight:600;
 }
 
 .total{
-  margin-top:8px;
+  display:flex;
+  justify-content:space-between;
+
+  margin-top:9px;
   padding-top:15px;
-  border-top:1px solid var(--line);
+
   color:var(--green);
+
+  border-top:1px solid var(--line);
+
   font-size:19px;
   font-weight:600;
+}
+
+.unit-count{
+  display:flex;
+  justify-content:space-between;
+
+  margin-top:10px;
+
+  color:var(--muted);
+
+  font-size:10px;
 }
 
 .check{
   display:flex;
   gap:9px;
+
   margin-top:17px;
+
   color:#4f5a56;
+
   font-size:11px;
   line-height:1.55;
 }
@@ -307,13 +514,17 @@ textarea{
   width:100%;
   margin-top:19px;
   padding:15px;
+
+  color:var(--white);
+  background:var(--green);
+
   border:0;
   border-radius:11px;
-  color:#fff;
-  background:var(--green);
+
   font-size:12px;
   font-weight:600;
   letter-spacing:.055em;
+
   cursor:pointer;
 }
 
@@ -321,13 +532,22 @@ textarea{
   background:var(--green2);
 }
 
+.primary:disabled{
+  opacity:.45;
+  cursor:not-allowed;
+}
+
 /* SUCCESS */
 
 .success{
   display:none;
+
   padding:42px 30px;
+
   text-align:center;
+
   background:#edf7f1;
+
   border:1px solid #bddbcc;
   border-radius:18px;
 }
@@ -341,9 +561,40 @@ textarea{
   line-height:1.7;
 }
 
+.success-order{
+  max-width:520px;
+  margin:22px auto 0;
+  padding:17px;
+
+  background:rgba(255,255,255,.72);
+
+  border-radius:12px;
+
+  text-align:left;
+}
+
+.success-line{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+
+  padding:6px 0;
+
+  color:var(--muted);
+
+  font-size:12px;
+  line-height:1.5;
+}
+
+.success-line strong{
+  color:var(--green);
+}
+
 .testNotice{
   margin-top:15px;
+
   color:var(--muted);
+
   font-size:10px;
   line-height:1.6;
 }
@@ -354,9 +605,40 @@ textarea{
   display:none;
 }
 
+.owner-stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+
+  margin-bottom:22px;
+}
+
+.owner-stat{
+  padding:15px;
+
+  background:var(--soft);
+
+  border-radius:12px;
+}
+
+.owner-stat small{
+  color:var(--muted);
+  font-size:10px;
+}
+
+.owner-stat strong{
+  display:block;
+  margin-top:5px;
+
+  color:var(--green);
+
+  font-size:21px;
+}
+
 .order{
   margin:11px 0;
   padding:16px;
+
   border:1px solid var(--line);
   border-radius:13px;
 }
@@ -374,21 +656,44 @@ textarea{
 
 .status{
   display:inline-block;
+
   padding:6px 10px;
+
   color:var(--green);
   background:var(--soft);
+
   border-radius:20px;
+
   font-size:10px;
   font-weight:600;
+}
+
+.clearbtn{
+  margin-top:15px;
+  padding:8px 11px;
+
+  color:var(--muted);
+  background:var(--white);
+
+  border:1px solid var(--line);
+  border-radius:8px;
+
+  font-size:10px;
+
+  cursor:pointer;
 }
 
 /* FOOTER */
 
 footer{
   padding:30px;
-  text-align:center;
-  border-top:1px solid var(--line);
+
   color:var(--muted);
+
+  border-top:1px solid var(--line);
+
+  text-align:center;
+
   font-size:10px;
   letter-spacing:.05em;
 }
@@ -397,11 +702,17 @@ footer{
 
 @media(max-width:640px){
 
-  header{padding:16px}
+  header{
+    padding:16px;
+  }
 
-  .logo{font-size:30px}
+  .logo{
+    font-size:30px;
+  }
 
-  .concierge{font-size:8px}
+  .concierge{
+    font-size:8px;
+  }
 
   .ownerbtn{
     padding:8px 10px;
@@ -413,8 +724,8 @@ footer{
   }
 
   .hero h1{
-    font-size:54px;
-    line-height:.92;
+    font-size:50px;
+    line-height:.94;
   }
 
   .hero p{
@@ -426,15 +737,27 @@ footer{
   }
 
   .services,
-  .cols{
+  .cols,
+  .owner-stats{
     grid-template-columns:1fr;
   }
 
   .card{
     padding:21px;
   }
-}
 
+  .service{
+    min-height:auto;
+  }
+
+  .quantity-control{
+    margin-top:18px;
+  }
+
+  .summary-item{
+    grid-template-columns:1fr auto;
+  }
+}
 </style>
 </head>
 
@@ -450,18 +773,17 @@ footer{
 </div>
 
 <button
-class="ownerbtn"
-onclick="toggleOwner()">
-Owner view
+  class="ownerbtn"
+  id="ownerButton"
+  onclick="toggleOwner()">
+  Owner view
 </button>
 
 </header>
 
 <section class="hero" id="hero">
 
-<h1>
-Your time. Returned.
-</h1>
+<h1>Your time. Returned.</h1>
 
 <p>
 We collect your laundry, take care of the rest,
@@ -480,33 +802,29 @@ COLLECTED · CARED FOR · RETURNED
 
 <div class="capacity">
 
-<small>
-THIS WEEK'S AVAILABILITY
-</small>
+<small>THIS WEEK'S AVAILABILITY</small>
 
 <strong id="capacityText">
-10 of 10 bags available
+10 of 10 service units available
 </strong>
+
+<div class="capacity-note">
+Each bag or bulky item uses one unit of weekly capacity.
+</div>
 
 </div>
 
 <section class="card">
 
-<h2>
-What can we take care of?
-</h2>
+<h2>What can we take care of?</h2>
 
 <p class="intro">
-Choose the service that best suits this collection.
+Add one or more services to your booking.
 </p>
 
 <div class="services">
 
-<div
-class="service selected"
-data-name="Standard Mixed Bag"
-data-price="220"
-onclick="choose(this)">
+<div class="service" id="service-standard">
 
 <div class="service-title">
 Standard Mixed Bag
@@ -520,13 +838,36 @@ R220
 Everyday clothing washed, dried, folded and pressed where appropriate.
 </div>
 
+<div class="turnaround">
+Monday collection → Wednesday return<br>
+or Wednesday collection → Friday return
 </div>
 
-<div
-class="service"
-data-name="Sports & Activewear"
-data-price="140"
-onclick="choose(this)">
+<div class="quantity-control">
+
+<button
+  type="button"
+  aria-label="Remove Standard Mixed Bag"
+  onclick="changeQuantity('standard',-1)">
+  −
+</button>
+
+<span class="quantity" id="qty-standard">
+0
+</span>
+
+<button
+  type="button"
+  aria-label="Add Standard Mixed Bag"
+  onclick="changeQuantity('standard',1)">
+  +
+</button>
+
+</div>
+
+</div>
+
+<div class="service" id="service-sports">
 
 <div class="service-title">
 Sports & Activewear
@@ -540,13 +881,36 @@ R140
 Dedicated care for gym wear, running gear and technical fabrics.
 </div>
 
+<div class="turnaround">
+Monday collection → Wednesday return<br>
+or Wednesday collection → Friday return
 </div>
 
-<div
-class="service"
-data-name="Bedding & Linen"
-data-price="280"
-onclick="choose(this)">
+<div class="quantity-control">
+
+<button
+  type="button"
+  aria-label="Remove Sports and Activewear"
+  onclick="changeQuantity('sports',-1)">
+  −
+</button>
+
+<span class="quantity" id="qty-sports">
+0
+</span>
+
+<button
+  type="button"
+  aria-label="Add Sports and Activewear"
+  onclick="changeQuantity('sports',1)">
+  +
+</button>
+
+</div>
+
+</div>
+
+<div class="service" id="service-bedding">
 
 <div class="service-title">
 Bedding & Linen
@@ -560,13 +924,35 @@ R280
 Sheets, duvet covers, pillowcases and household towels.
 </div>
 
+<div class="turnaround">
+Monday collection → Friday return
 </div>
 
-<div
-class="service"
-data-name="Blanket / Heavy Duvet"
-data-price="160"
-onclick="choose(this)">
+<div class="quantity-control">
+
+<button
+  type="button"
+  aria-label="Remove Bedding and Linen"
+  onclick="changeQuantity('bedding',-1)">
+  −
+</button>
+
+<span class="quantity" id="qty-bedding">
+0
+</span>
+
+<button
+  type="button"
+  aria-label="Add Bedding and Linen"
+  onclick="changeQuantity('bedding',1)">
+  +
+</button>
+
+</div>
+
+</div>
+
+<div class="service" id="service-duvet">
 
 <div class="service-title">
 Blanket / Heavy Duvet
@@ -580,39 +966,41 @@ R160
 One bulky item, subject to its care label and suitability.
 </div>
 
+<div class="turnaround">
+Monday collection → Friday return
+</div>
+
+<div class="quantity-control">
+
+<button
+  type="button"
+  aria-label="Remove Blanket or Heavy Duvet"
+  onclick="changeQuantity('duvet',-1)">
+  −
+</button>
+
+<span class="quantity" id="qty-duvet">
+0
+</span>
+
+<button
+  type="button"
+  aria-label="Add Blanket or Heavy Duvet"
+  onclick="changeQuantity('duvet',1)">
+  +
+</button>
+
 </div>
 
 </div>
 
-<label>
-Quantity
-</label>
-
-<select
-id="qty"
-onchange="updateSummary()">
-
-<option value="1">
-1 bag / item
-</option>
-
-<option value="2">
-2 bags / items
-</option>
-
-<option value="3">
-3 bags / items
-</option>
-
-</select>
+</div>
 
 </section>
 
 <section class="card">
 
-<h2>
-Collection
-</h2>
+<h2>Collection</h2>
 
 <p class="intro">
 Where should SORTED. collect your laundry?
@@ -622,92 +1010,117 @@ Where should SORTED. collect your laundry?
 
 <div>
 
-<label>
+<label for="name">
 Name
 </label>
 
 <input
-id="name"
-placeholder="Your name">
+  id="name"
+  autocomplete="name"
+  placeholder="Your name">
 
 </div>
 
 <div>
 
-<label>
+<label for="phone">
 WhatsApp number
 </label>
 
 <input
-id="phone"
-type="tel"
-placeholder="082 123 4567">
+  id="phone"
+  type="tel"
+  autocomplete="tel"
+  placeholder="082 123 4567">
 
 </div>
 
 </div>
 
-<label>
+<label for="address">
 Collection address
 </label>
 
 <input
-id="address"
-placeholder="House / unit and street">
+  id="address"
+  autocomplete="street-address"
+  placeholder="House / unit and street">
 
-<label>
-Collection cycle
+<label for="collectionDay">
+Collection day
 </label>
 
-<select id="cycle">
+<select
+  id="collectionDay"
+  onchange="updateSummary()">
 
-<option>
-Monday collection → Wednesday return
+<option value="monday">
+Monday
 </option>
 
-<option>
-Wednesday collection → Friday return
+<option value="wednesday">
+Wednesday
 </option>
 
 </select>
 
-<label>
+<div
+  class="schedule-note"
+  id="scheduleNote">
+
+<strong>Return schedule</strong>
+
+Standard and Sports items collected Monday are returned Wednesday.
+Bedding, linen, blankets and heavy duvets are returned Friday.
+
+</div>
+
+<label for="notes">
 Anything we should know?
 </label>
 
 <textarea
-id="notes"
-placeholder="Gate instructions, stains, special handling requests..."></textarea>
+  id="notes"
+  placeholder="Gate instructions, stains, special handling requests..."></textarea>
 
 </section>
 
 <section class="card">
 
-<h2>
-Review your booking
-</h2>
+<h2>Review your booking</h2>
 
-<div class="summary">
+<div
+  class="empty-basket"
+  id="emptyBasket">
 
-<div class="row">
-<span>Service</span>
-<strong id="sumService">
-Standard Mixed Bag
-</strong>
+Your basket is empty. Add at least one service above.
+
 </div>
 
-<div class="row">
-<span>Quantity</span>
-<strong id="sumQty">
-1
+<div
+  class="summary"
+  id="summary">
+
+<div id="summaryItems"></div>
+
+<div class="unit-count">
+
+<span>Weekly capacity used</span>
+
+<strong id="summaryUnits">
+0 units
 </strong>
+
 </div>
 
-<div class="row total">
+<div class="total">
+
 <span>Total</span>
-<span id="sumTotal">
-R220
+
+<span id="summaryTotal">
+R0
 </span>
+
 </div>
 
 </div>
@@ -715,19 +1128,21 @@ R220
 <div class="check">
 
 <input
-type="checkbox"
-id="terms">
+  type="checkbox"
+  id="terms">
 
 <span>
-I confirm that the items are suitable for the selected laundry
-service and that any special care requirements have been disclosed.
+I confirm that the items are suitable for the selected services
+and that any special care requirements have been disclosed.
 </span>
 
 </div>
 
 <button
-class="primary"
-onclick="book()">
+  class="primary"
+  id="confirmButton"
+  onclick="book()"
+  disabled>
 
 CONFIRM TEST BOOKING
 
@@ -743,18 +1158,21 @@ no laundry collection will be scheduled.
 </section>
 
 <div
-class="success"
-id="success">
+  class="success"
+  id="success">
 
-<h2>
-You're SORTED.
-</h2>
+<h2>You're SORTED.</h2>
 
-<p id="successText"></p>
+<p id="successReference"></p>
+
+<div
+  class="success-order"
+  id="successOrder">
+</div>
 
 <button
-class="primary"
-onclick="sendWhatsApp()">
+  class="primary"
+  onclick="sendWhatsApp()">
 
 SEND BOOKING TO SORTED. ON WHATSAPP
 
@@ -775,17 +1193,57 @@ Simply press Send to complete the test.
 
 <section class="card">
 
-<h2>
-SORTED. dashboard
-</h2>
+<h2>SORTED. dashboard</h2>
 
 <p class="intro">
-Prototype bookings stored on this device.
+Prototype bookings created on this device.
 </p>
+
+<div class="owner-stats">
+
+<div class="owner-stat">
+
+<small>Test bookings</small>
+
+<strong id="ownerBookings">
+0
+</strong>
+
+</div>
+
+<div class="owner-stat">
+
+<small>Units booked</small>
+
+<strong id="ownerUnits">
+0
+</strong>
+
+</div>
+
+<div class="owner-stat">
+
+<small>Test value</small>
+
+<strong id="ownerRevenue">
+R0
+</strong>
+
+</div>
+
+</div>
 
 <div id="orders">
 No test bookings yet.
 </div>
+
+<button
+  class="clearbtn"
+  onclick="clearTestBookings()">
+
+Clear test bookings on this device
+
+</button>
 
 </section>
 
@@ -800,439 +1258,553 @@ SORTED. Laundry Concierge · Your time. Returned.
 </div>
 
 <script>
+const LIMIT = 10;
 
-const LIMIT=10;
+const SORTED_WHATSAPP = "27827237528";
 
-const SORTED_WHATSAPP =
-"27827237528";
+const services = {
+  standard:{
+    name:"Standard Mixed Bag",
+    price:220,
+    quantity:0,
+    turnaround:"regular"
+  },
+  sports:{
+    name:"Sports & Activewear",
+    price:140,
+    quantity:0,
+    turnaround:"regular"
+  },
+  bedding:{
+    name:"Bedding & Linen",
+    price:280,
+    quantity:0,
+    turnaround:"friday"
+  },
+  duvet:{
+    name:"Blanket / Heavy Duvet",
+    price:160,
+    quantity:0,
+    turnaround:"friday"
+  }
+};
 
-let service =
-"Standard Mixed Bag";
-
-let price =
-220;
-
-let latestOrder =
-null;
+let latestOrder = null;
 
 function getOrders(){
-
-return JSON.parse(
-localStorage.getItem("sortedOrders") || "[]"
-);
-
+  return JSON.parse(
+    localStorage.getItem("sortedOrders") || "[]"
+  );
 }
 
 function saveOrders(data){
-
-localStorage.setItem(
-"sortedOrders",
-JSON.stringify(data)
-);
-
+  localStorage.setItem(
+    "sortedOrders",
+    JSON.stringify(data)
+  );
 }
 
-function used(){
-
-return getOrders()
-.reduce(
-(n,o)=>n + Number(o.qty),
-0
-);
-
+function storedUnits(){
+  return getOrders().reduce(
+    (total,order) => total + Number(order.units || 0),
+    0
+  );
 }
 
-function choose(el){
-
-document
-.querySelectorAll(".service")
-.forEach(
-x=>x.classList.remove("selected")
-);
-
-el.classList.add("selected");
-
-service =
-el.dataset.name;
-
-price =
-Number(el.dataset.price);
-
-updateSummary();
-
+function basketUnits(){
+  return Object.values(services).reduce(
+    (total,item) => total + item.quantity,
+    0
+  );
 }
 
-function updateSummary(){
+function basketTotal(){
+  return Object.values(services).reduce(
+    (total,item) => total + item.quantity * item.price,
+    0
+  );
+}
 
-const qty =
-Number(
-document
-.getElementById("qty")
-.value
-);
+function hasFridayItems(){
+  return services.bedding.quantity > 0 ||
+         services.duvet.quantity > 0;
+}
 
-document
-.getElementById("sumService")
-.textContent =
-service;
+function returnText(item){
+  const collectionDay =
+    document.getElementById("collectionDay").value;
 
-document
-.getElementById("sumQty")
-.textContent =
-qty;
+  if(item.turnaround === "friday"){
+    return "Monday collection → Friday return";
+  }
 
-document
-.getElementById("sumTotal")
-.textContent =
-"R" + (price * qty);
+  if(collectionDay === "wednesday"){
+    return "Wednesday collection → Friday return";
+  }
 
-updateCapacity();
+  return "Monday collection → Wednesday return";
+}
 
+function selectedItems(){
+  return Object.entries(services)
+    .filter(([key,item]) => item.quantity > 0)
+    .map(([key,item]) => ({
+      key:key,
+      name:item.name,
+      price:item.price,
+      quantity:item.quantity,
+      lineTotal:item.quantity * item.price,
+      schedule:returnText(item)
+    }));
+}
+
+function changeQuantity(key,change){
+  const item = services[key];
+  const newQuantity = item.quantity + change;
+
+  if(newQuantity < 0){
+    return;
+  }
+
+  const proposedUnits =
+    basketUnits() + change;
+
+  const remaining =
+    LIMIT - storedUnits();
+
+  if(proposedUnits > remaining){
+    alert(
+      "That would exceed the remaining weekly test capacity."
+    );
+    return;
+  }
+
+  item.quantity = newQuantity;
+
+  if(hasFridayItems()){
+    document.getElementById("collectionDay").value =
+      "monday";
+  }
+
+  updateSummary();
+}
+
+function updateServiceCards(){
+  Object.entries(services).forEach(([key,item]) => {
+    document.getElementById("qty-" + key).textContent =
+      item.quantity;
+
+    document
+      .getElementById("service-" + key)
+      .classList
+      .toggle("active",item.quantity > 0);
+  });
+}
+
+function updateCollectionOptions(){
+  const collectionSelect =
+    document.getElementById("collectionDay");
+
+  const wednesdayOption =
+    collectionSelect.querySelector(
+      'option[value="wednesday"]'
+    );
+
+  const scheduleNote =
+    document.getElementById("scheduleNote");
+
+  if(hasFridayItems()){
+    collectionSelect.value = "monday";
+    wednesdayOption.disabled = true;
+
+    scheduleNote.innerHTML =
+      "<strong>Monday collection required</strong>" +
+      "Bedding, linen, blankets and heavy duvets are collected Monday " +
+      "and returned Friday. Standard and Sports items in the same booking " +
+      "will be returned Wednesday.";
+  }else{
+    wednesdayOption.disabled = false;
+
+    if(collectionSelect.value === "wednesday"){
+      scheduleNote.innerHTML =
+        "<strong>Wednesday collection</strong>" +
+        "Standard Mixed Bag and Sports & Activewear items are returned Friday.";
+    }else{
+      scheduleNote.innerHTML =
+        "<strong>Monday collection</strong>" +
+        "Standard Mixed Bag and Sports & Activewear items are returned Wednesday.";
+    }
+  }
 }
 
 function updateCapacity(){
+  const used =
+    storedUnits();
 
-const remaining =
-Math.max(
-0,
-LIMIT - used()
-);
+  const remaining =
+    Math.max(0,LIMIT - used);
 
-document
-.getElementById("capacityText")
-.textContent =
-remaining +
-" of " +
-LIMIT +
-" bags available";
+  document.getElementById("capacityText").textContent =
+    remaining +
+    " of " +
+    LIMIT +
+    " service units available";
+}
 
+function updateSummary(){
+  updateServiceCards();
+  updateCollectionOptions();
+
+  const items =
+    selectedItems();
+
+  const units =
+    basketUnits();
+
+  const total =
+    basketTotal();
+
+  const emptyBasket =
+    document.getElementById("emptyBasket");
+
+  const summary =
+    document.getElementById("summary");
+
+  const confirmButton =
+    document.getElementById("confirmButton");
+
+  if(!items.length){
+    emptyBasket.style.display = "block";
+    summary.style.display = "none";
+    confirmButton.disabled = true;
+    updateCapacity();
+    return;
+  }
+
+  emptyBasket.style.display = "none";
+  summary.style.display = "block";
+  confirmButton.disabled = false;
+
+  document.getElementById("summaryItems").innerHTML =
+    items.map(item => `
+      <div class="summary-item">
+        <div>
+          <span class="summary-name">
+            ${item.quantity} × ${safe(item.name)}
+          </span>
+          <span class="summary-return">
+            ${safe(item.schedule)}
+          </span>
+        </div>
+        <div class="summary-price">
+          R${item.lineTotal}
+        </div>
+      </div>
+    `).join("");
+
+  document.getElementById("summaryUnits").textContent =
+    units +
+    (units === 1 ? " unit" : " units");
+
+  document.getElementById("summaryTotal").textContent =
+    "R" + total;
+
+  updateCapacity();
 }
 
 function book(){
+  const items =
+    selectedItems();
 
-const name =
-document
-.getElementById("name")
-.value
-.trim();
+  const name =
+    document.getElementById("name").value.trim();
 
-const phone =
-document
-.getElementById("phone")
-.value
-.trim();
+  const phone =
+    document.getElementById("phone").value.trim();
 
-const address =
-document
-.getElementById("address")
-.value
-.trim();
+  const address =
+    document.getElementById("address").value.trim();
 
-const cycle =
-document
-.getElementById("cycle")
-.value;
+  const notes =
+    document.getElementById("notes").value.trim();
 
-const notes =
-document
-.getElementById("notes")
-.value
-.trim();
+  const collectionDay =
+    document.getElementById("collectionDay").value;
 
-const qty =
-Number(
-document
-.getElementById("qty")
-.value
-);
+  if(!items.length){
+    alert(
+      "Please add at least one service to your booking."
+    );
+    return;
+  }
 
-if(
-!name ||
-!phone ||
-!address
-){
+  if(!name || !phone || !address){
+    alert(
+      "Please enter your name, WhatsApp number and collection address."
+    );
+    return;
+  }
 
-alert(
-"Please enter your name, WhatsApp number and collection address."
-);
+  if(!document.getElementById("terms").checked){
+    alert(
+      "Please confirm the laundry care statement."
+    );
+    return;
+  }
 
-return;
+  if(storedUnits() + basketUnits() > LIMIT){
+    alert(
+      "That booking exceeds the remaining weekly test capacity."
+    );
+    return;
+  }
 
-}
+  latestOrder = {
+    id:"S" + Date.now().toString().slice(-6),
+    name:name,
+    phone:phone,
+    address:address,
+    notes:notes,
+    collectionDay:collectionDay,
+    items:items,
+    units:basketUnits(),
+    total:basketTotal(),
+    status:"Test booking"
+  };
 
-if(
-!document
-.getElementById("terms")
-.checked
-){
+  const data =
+    getOrders();
 
-alert(
-"Please confirm the laundry care statement."
-);
+  data.push(latestOrder);
 
-return;
+  saveOrders(data);
 
-}
+  document
+    .querySelectorAll("#customer .card")
+    .forEach(card => card.style.display = "none");
 
-if(
-used() + qty > LIMIT
-){
+  document.querySelector(".capacity").style.display =
+    "none";
 
-alert(
-"That booking exceeds the remaining test capacity."
-);
+  document.getElementById("success").style.display =
+    "block";
 
-return;
+  document.getElementById("successReference").innerHTML =
+    "<strong>" +
+    latestOrder.id +
+    "</strong><br>TEST BOOKING ONLY";
 
-}
+  document.getElementById("successOrder").innerHTML =
+    latestOrder.items.map(item => `
+      <div class="success-line">
+        <span>
+          ${item.quantity} × ${safe(item.name)}
+          <br>
+          <small>${safe(item.schedule)}</small>
+        </span>
+        <strong>R${item.lineTotal}</strong>
+      </div>
+    `).join("") +
+    `
+      <div class="success-line"
+           style="border-top:1px solid #dce3df;
+                  margin-top:8px;
+                  padding-top:14px;">
+        <strong>Total</strong>
+        <strong>R${latestOrder.total}</strong>
+      </div>
+    `;
 
-latestOrder = {
+  updateCapacity();
 
-id:
-"S" +
-Date.now()
-.toString()
-.slice(-6),
-
-name:name,
-
-phone:phone,
-
-address:address,
-
-cycle:cycle,
-
-notes:notes,
-
-qty:qty,
-
-service:service,
-
-total:
-price * qty,
-
-status:
-"Test booking"
-
-};
-
-const data =
-getOrders();
-
-data.push(
-latestOrder
-);
-
-saveOrders(
-data
-);
-
-document
-.querySelectorAll("#customer .card")
-.forEach(
-x => x.style.display = "none"
-);
-
-document
-.querySelector(".capacity")
-.style.display =
-"none";
-
-document
-.getElementById("success")
-.style.display =
-"block";
-
-document
-.getElementById("successText")
-.innerHTML =
-
-"<strong>" +
-latestOrder.id +
-"</strong><br><br>" +
-
-latestOrder.qty +
-" × " +
-latestOrder.service +
-
-"<br>" +
-latestOrder.cycle +
-
-"<br><br>" +
-
-"<strong>" +
-"TEST ONLY · R" +
-latestOrder.total +
-"</strong>";
-
-updateCapacity();
-
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
 }
 
 function sendWhatsApp(){
+  if(!latestOrder){
+    return;
+  }
 
-if(!latestOrder){
-return;
-}
+  const itemLines =
+    latestOrder.items.map(item =>
+      `*${item.quantity} × ${item.name}* · R${item.lineTotal}\n${item.schedule}`
+    ).join("\n\n");
 
-let text =
-
-`Hi SORTED. 👋
+  let text =
+`Hi SORTED.
 
 Here's my test booking:
 
-*${latestOrder.id} · ${latestOrder.service}*
-${latestOrder.qty} bag${latestOrder.qty > 1 ? "s" : ""} · R${latestOrder.total}
+*${latestOrder.id}*
 
-*Collection*
-${latestOrder.cycle}
+${itemLines}
+
+*Collection address*
 ${latestOrder.address}`;
 
-if(latestOrder.notes){
-
-text +=
-
+  if(latestOrder.notes){
+    text +=
 `
 
 *Special instructions*
 ${latestOrder.notes}`;
+  }
 
-}
-
-text +=
-
+  text +=
 `
 
 *Customer*
 ${latestOrder.name} · ${latestOrder.phone}
 
+*Total: R${latestOrder.total}*
+
 _TEST BOOKING ONLY_`;
 
-const url =
+  const url =
+    "https://wa.me/" +
+    SORTED_WHATSAPP +
+    "?text=" +
+    encodeURIComponent(text);
 
-"https://wa.me/" +
-SORTED_WHATSAPP +
-"?text=" +
-encodeURIComponent(text);
-
-window.open(
-url,
-"_blank"
-);
-
+  window.open(url,"_blank");
 }
 
 function toggleOwner(){
+  const owner =
+    document.getElementById("owner");
 
-const owner =
-document
-.getElementById("owner");
+  const customer =
+    document.getElementById("customer");
 
-const customer =
-document
-.getElementById("customer");
+  const hero =
+    document.getElementById("hero");
 
-const hero =
-document
-.getElementById("hero");
+  const button =
+    document.getElementById("ownerButton");
 
-const showing =
-owner.style.display === "block";
+  const showingOwner =
+    owner.style.display === "block";
 
-owner.style.display =
-showing
-? "none"
-: "block";
+  owner.style.display =
+    showingOwner ? "none" : "block";
 
-customer.style.display =
-showing
-? "block"
-: "none";
+  customer.style.display =
+    showingOwner ? "block" : "none";
 
-hero.style.display =
-showing
-? "block"
-: "none";
+  hero.style.display =
+    showingOwner ? "block" : "none";
 
-if(!showing){
-renderOrders();
-}
+  button.textContent =
+    showingOwner ? "Owner view" : "Customer view";
 
+  if(!showingOwner){
+    renderOrders();
+  }
 }
 
 function renderOrders(){
+  const data =
+    getOrders();
 
-const data =
-getOrders();
+  const units =
+    data.reduce(
+      (total,order) => total + Number(order.units || 0),
+      0
+    );
 
-const box =
-document
-.getElementById("orders");
+  const revenue =
+    data.reduce(
+      (total,order) => total + Number(order.total || 0),
+      0
+    );
 
-if(!data.length){
+  document.getElementById("ownerBookings").textContent =
+    data.length;
 
-box.innerHTML =
-'<p class="intro">No test bookings yet.</p>';
+  document.getElementById("ownerUnits").textContent =
+    units;
 
-return;
+  document.getElementById("ownerRevenue").textContent =
+    "R" + revenue;
 
+  const box =
+    document.getElementById("orders");
+
+  if(!data.length){
+    box.innerHTML =
+      '<p class="intro">No test bookings yet.</p>';
+    return;
+  }
+
+  box.innerHTML =
+    data.map(order => {
+      const itemText =
+        Array.isArray(order.items)
+          ? order.items.map(item =>
+              `${item.quantity} × ${safe(item.name)} — ${safe(item.schedule)}`
+            ).join("<br>")
+          : "Earlier single-service test booking";
+
+      return `
+        <div class="order">
+
+          <strong>
+            ${safe(order.name)} · ${safe(order.id)}
+          </strong>
+
+          <p>
+            ${itemText}
+          </p>
+
+          <p>
+            ${safe(order.address)}
+            <br>
+            Total: R${Number(order.total || 0)}
+          </p>
+
+          <span class="status">
+            ${safe(order.status || "Test booking")}
+          </span>
+
+        </div>
+      `;
+    }).join("");
 }
 
-box.innerHTML =
+function clearTestBookings(){
+  const shouldClear =
+    confirm(
+      "Clear all prototype bookings stored on this device?"
+    );
 
-data.map(
-o => `
+  if(!shouldClear){
+    return;
+  }
 
-<div class="order">
+  localStorage.removeItem("sortedOrders");
 
-<strong>
-${safe(o.name)} · ${o.id}
-</strong>
-
-<p>
-${o.qty} ×
-${safe(o.service)}
-· R${o.total}
-</p>
-
-<p>
-${safe(o.address)}
-<br>
-${safe(o.cycle)}
-</p>
-
-<span class="status">
-${safe(o.status)}
-</span>
-
-</div>
-
-`
-).join("");
-
+  renderOrders();
+  updateCapacity();
 }
 
-function safe(v){
-
-return String(v)
-.replace(
-/[&<>"']/g,
-c => ({
-
-"&":"&amp;",
-"<":"&lt;",
-">":"&gt;",
-'"':"&quot;",
-"'":"&#39;"
-
-})[c]
-);
-
+function safe(value){
+  return String(value).replace(
+    /[&<>"']/g,
+    character => ({
+      "&":"&amp;",
+      "<":"&lt;",
+      ">":"&gt;",
+      '"':"&quot;",
+      "'":"&#39;"
+    })[character]
+  );
 }
 
 updateSummary();
 updateCapacity();
-
 </script>
 
 </body>
